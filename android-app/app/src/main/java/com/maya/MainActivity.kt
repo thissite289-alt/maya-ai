@@ -151,8 +151,7 @@ fun ChatScreen(
                                         else "হয়ে গেছে! ${result.action.skill} সম্পূর্ণ।"
                                     )
                                     if (result.action is MayaAction.ReadScreen && ScreenReader.lastText.isNotBlank())
-                                        messages.add("স্ক্রিনে যা আছে:
-" + ScreenReader.lastText.take(500))
+                                        messages.add("স্ক্রিনে যা আছে:\n" + ScreenReader.lastText.take(500))
                                 } else {
                                     mayaSay("চেষ্টা করলাম, কিন্তু হলো না — Accessibility চালু আছে কিনা দেখো।")
                                 }
